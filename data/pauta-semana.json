@@ -1,22 +1,24 @@
 {
-  "atualizado": "2026-12-04T17:31:52.540Z",
+  "atualizado": "2026-12-05T17:36:28.030Z",
   "frentes": {
     "Executivo": [
-      "Congresso promulga a PEC da Segurança, que amplia atuação do governo federal no combate ao crime organizado",
-      "Helder Barbalho: ‘Não é mais possível vermos a falta de estratégia no planejamento do dinheiro público’",
-      "Lobista teria se reunido com secretário do governo federal no Palácio do Planalto para tratar de desvio de emendas parlamentares destinadas a hospitais do RS"
+      "A pedido da PF, Mendonça prorroga inquéritos do Caso Lulinha",
+      "Com Central de Compras, Governo Federal faz economia de R$ 3,4 bi entre 2023 e 2026"
     ],
     "Legislativo": [
-      "Promulgada Emenda da Segurança Pública; Lula cria ministério para a área",
-      "Congresso promulga Emenda com novo pacto federativo para a segurança",
-      "Promulgada emenda constitucional que fortalece a segurança pública e o combate ao crime organizado",
-      "Emendas ao orçamento devem obedecer vontade das urnas, afirma deputado Romanelli (PSD)",
-      "Congresso Nacional promulga emenda que fortalece a segurança pública"
+      "Congresso Nacional promulga emenda à constituição da segurança pública"
     ],
     "Judiciário": [
-      "Vale vê contradição em decisão de Fachin e pede fim dos repasses de novo auxílio aos atingidos de Brumadinho",
-      "Vorcaro e outros investigados no escândalo do Master sofrem derrotas em série no STF",
-      "Quem está na disputa pelo STF? Veja os nomes e os apoios que pesam para Lula"
+      "STF invalida regras do Espírito Santo que restringiam benefícios de ICMS a produtos locais",
+      "As semelhanças entre o caso Master e o escândalo do mensalão para o STF",
+      "STF inclui autistas nível 1 na alíquota zero para compra de carro"
+    ],
+    "Crime/Narco": [
+      "Operação no Rio mira lavagem de dinheiro pelo Comando Vermelho",
+      "Polícia Civil deflagra operação de combate às organizações criminosas e prende investigados por homicídio e tráfico de drogas em Rio Brilhante",
+      "PCC avança no exterior, monta operação na África pela 1ª vez e está presente em 36 países",
+      "PEC da Segurança marca vitória estratégica de Lula e dá protagonismo federal contra o crime organizado, avalia analista",
+      "Operação Renorcrim gera prejuízo estimado de R$ 52,46 milhões ao crime organizado e resulta em 402 prisões"
     ]
   }
 }
