@@ -1,23 +1,26 @@
 {
-  "atualizado": "2026-12-17T15:29:05.328Z",
+  "atualizado": "2026-12-18T15:29:16.638Z",
   "frentes": {
+    "Executivo": [
+      "PF e CGU combatem fraudes em contratos de atendimento a pessoas com deficiência — Polícia Federal",
+      "Congresso aprova Orçamento de 2027 com participação de Giordano",
+      "Na greve de 2025, categoria denunciou a fraude do governo Ibaneis-Celina que afundou o BRB e colocou os serviços públicos em risco - Sinpro-DF",
+      "Empresário citado em caso Lulinha é alvo de operação por suspeita de fraudes no Governo do DF",
+      "PF reprime esquema de corrupção e fraude tributária em Roraima — Polícia Federal"
+    ],
     "Legislativo": [
-      "Senado aprova projeto que impede aumento de tributos sobre filantrópicas — Senado Notícias",
-      "Câmara aprova projeto que cria o Estatuto do Aprendiz",
-      "Entenda o que muda com o pacote de ajuste fiscal",
-      "Câmara conclui votação de projeto do ajuste fiscal que taxa big techs; texto segue para sanção"
+      "Câmara aprova aumento de pena para quem praticar roubo usando capacete ou máscara",
+      "Congresso derruba vetos de Lula e confirma aumento salarial a servidores do Judiciário, Senado, MP e TCU",
+      "Após aprovar ajuste fiscal, Congresso pode restabelecer reajustes a servidores do Judiciário e Legislativo antes do recesso"
     ],
     "Judiciário": [
-      "Judiciário remaneja penduricalhos após decisão do STF sobre supersalários e amplia remuneração em 23 tribunais, diz estudo",
-      "OAB vai ao STF contra o calote previdenciário e dos precatórios na emenda do ajuste fiscal",
-      "Decisão do STF sobre supersalários gera remanejamento de penduricalhos, aponta estudo"
+      "OAB participa de reunião sobre cumprimento de acordo do STF para concessão de benefícios previdenciários"
     ],
     "Crime/Narco": [
-      "MPRJ e Polícia fazem operação contra contraventor e crime organizado",
-      "BC decreta liquidação da BK Bank, alvo da Carbono Oculto",
-      "Operação contra crime organizado cumpre mandados na Grande João Pessoa",
-      "Exército apreende mais de 55 toneladas de drogas na fronteira: operação em 6 estados causa prejuízo de R$ 655 milhões ao crime organizado",
-      "Capitão e cabo da PM são investigados por ligação com o crime organizado"
+      "SENAPPEN e polícias penais dos estados apreendem 949 celulares na 14ª fase da Operação MUTE Nacional",
+      "Operação da PF e do MPRJ mira núcleo financeiro de milícia no Rio",
+      "Operação Brasil Contra o Crime Organizado apreende 265 kg de entorpecente em Nova Mamoré após troca de tiros na fronteira",
+      "Operação Mute Nacional apreende 949 celulares em penitenciárias na 14ª fase"
     ]
   }
 }
